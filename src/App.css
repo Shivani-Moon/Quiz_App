@@ -1,0 +1,85 @@
+/* Global look */
+body {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  font-family: "Poppins", system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  min-height: 100vh;
+}
+
+/* Spacing so content isn't hidden behind fixed navbar */
+.content-offset { margin-top: 84px; }
+
+/* Hero (Home) */
+.home-hero {
+  max-width: 900px;
+  background: linear-gradient(135deg, rgba(255,255,255,0.08), rgba(255,255,255,0.04));
+  border: 1px solid rgba(255,255,255,0.25);
+  backdrop-filter: blur(10px);
+  border-radius: 24px;
+}
+.text-light-50 { color: rgba(255,255,255,0.9); }
+
+/* Cards */
+.quiz-card, .scores-card {
+  max-width: 720px;
+  background: rgba(255,255,255,0.12);
+  border: 1px solid rgba(255,255,255,0.25);
+  color: #fff;
+  backdrop-filter: blur(10px);
+}
+
+/* Buttons */
+.btn-gradient {
+  background: linear-gradient(45deg, #6a11cb, #2575fc);
+  border: none;
+  color: #fff;
+  font-weight: 600;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+}
+.btn-gradient:hover { filter: brightness(1.05); transform: translateY(-1px); }
+
+/* Options */
+/* Options */
+.option-btn {
+  display: block;
+  width: 100%;
+  margin: 10px 0;
+  padding: 14px 20px;
+  border-radius: 12px;
+  border: none;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  
+  /* Always visible solid background */
+  background: linear-gradient(135deg, #333, #444);
+  color: #fff;
+  
+  transition: transform .2s ease, box-shadow .2s ease, filter .2s ease;
+}
+
+/* Hover just makes it brighter */
+.option-btn:hover:not(:disabled) {
+  filter: brightness(1.1);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.25);
+}
+
+/* Disabled state */
+.option-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+/* Correct / Wrong states */
+.btn-correct {
+  background: linear-gradient(45deg, #00c853, #64dd17) !important;
+  color: #fff !important;
+}
+
+.btn-wrong {
+  background: linear-gradient(45deg, #d50000, #ff1744) !important;
+  color: #fff !important;
+}
+
+/* Navbar tweaks */
+.navbar .nav-link.active { font-weight: 700; }
